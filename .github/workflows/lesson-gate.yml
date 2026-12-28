@@ -1,0 +1,14 @@
+name: lesson-gate
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  lesson-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check lesson order and checklist
+        run: bash scripts/check-lesson.sh "${{ github.head_ref }}" "origin/${{ github.base_ref }}"
