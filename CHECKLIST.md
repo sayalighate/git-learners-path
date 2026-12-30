@@ -45,7 +45,7 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [x] L07.4 PR is green and ready to merge
 
 ## Lesson 08
-- [ ] L08.1 Squashed commits with rebase -i
-- [ ] L08.2 Reverted a commit
-- [ ] L08.3 Recovered a commit with reflog
-- [ ] L08.4 PR is green and ready to merge
+- [x] L08.1 Squashed commits with rebase -i
+- [x] L08.2 Reverted a commit
+- [x] L08.3 Recovered a commit with reflog
+- [x] L08.4 PR is green and ready to merge
