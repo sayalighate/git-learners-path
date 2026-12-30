@@ -16,10 +16,10 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [x] L02.4 PR is green and ready to merge
 
 ## Lesson 03
-- [ ] L03.1 Did a fast-forward merge
-- [ ] L03.2 Did a --no-ff merge
-- [ ] L03.3 Read git log --graph
-- [ ] L03.4 PR is green and ready to merge
+- [x] L03.1 Did a fast-forward merge
+- [x] L03.2 Did a --no-ff merge
+- [x] L03.3 Read git log --graph
+- [x] L03.4 PR is green and ready to merge
 
 ## Lesson 04
 - [ ] L04.1 Caused a conflict
