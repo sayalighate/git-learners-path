@@ -39,10 +39,10 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [ ] L06.4 PR is green and ready to merge
 
 ## Lesson 07
-- [ ] L07.1 Opened a draft practice PR into track/lesson-07
-- [ ] L07.2 Reviewed and commented on my own diff
-- [ ] L07.3 Squash-merged the practice PR
-- [ ] L07.4 PR is green and ready to merge
+- [x] L07.1 Opened a draft practice PR into track/lesson-07
+- [x] L07.2 Reviewed and commented on my own diff
+- [x] L07.3 Squash-merged the practice PR
+- [x] L07.4 PR is green and ready to merge
 
 ## Lesson 08
 - [ ] L08.1 Squashed commits with rebase -i
