@@ -1,0 +1,3 @@
+# Lesson 06
+- My issue: #1
+- Difference between "refs #N" and "Closes #N": ...
