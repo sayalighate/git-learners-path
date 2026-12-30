@@ -3,11 +3,11 @@
 Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The `lesson-gate` check fails if any box for the lesson is unticked, if the submission file is missing, or if an earlier lesson has not been merged.
 
 ## Lesson 01
-- [ ] L01.1 Cloned the repo
-- [ ] L01.2 Switched to branch track/lesson-01
-- [ ] L01.3 Made a commit with git add and git commit
-- [ ] L01.4 Read git log and git diff
-- [ ] L01.5 PR is green and ready to merge
+- [x] L01.1 Cloned the repo
+- [x] L01.2 Switched to branch track/lesson-01
+- [x] L01.3 Made a commit with git add and git commit
+- [x] L01.4 Read git log and git diff
+- [x] L01.5 PR is green and ready to merge
 
 ## Lesson 02
 - [ ] L02.1 Created and listed branches
@@ -39,9 +39,9 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [ ] L06.4 PR is green and ready to merge
 
 ## Lesson 07
-- [ ] L07.1 Opened a draft PR
-- [ ] L07.2 Commented on my diff
-- [ ] L07.3 Used squash and merge
+- [ ] L07.1 Opened a draft practice PR into track/lesson-07
+- [ ] L07.2 Reviewed and commented on my own diff
+- [ ] L07.3 Squash-merged the practice PR
 - [ ] L07.4 PR is green and ready to merge
 
 ## Lesson 08
