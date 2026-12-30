@@ -33,10 +33,10 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [x] L05.4 PR is green and ready to merge
 
 ## Lesson 06
-- [ ] L06.1 Created an issue from the template
-- [ ] L06.2 Referenced it in a commit
-- [ ] L06.3 Closed it with Closes # in the PR
-- [ ] L06.4 PR is green and ready to merge
+- [x] L06.1 Created an issue from the template
+- [x] L06.2 Referenced it in a commit
+- [x] L06.3 Closed it with Closes # in the PR
+- [x] L06.4 PR is green and ready to merge
 
 ## Lesson 07
 - [ ] L07.1 Opened a draft practice PR into track/lesson-07
