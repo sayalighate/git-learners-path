@@ -27,10 +27,10 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [x] L04.3 PR is green and ready to merge
 
 ## Lesson 05
-- [ ] L05.1 Added upstream remote
-- [ ] L05.2 Fetched and pulled
-- [ ] L05.3 Pushed with -u
-- [ ] L05.4 PR is green and ready to merge
+- [x] L05.1 Added upstream remote
+- [x] L05.2 Fetched and pulled
+- [x] L05.3 Pushed with -u
+- [x] L05.4 PR is green and ready to merge
 
 ## Lesson 06
 - [ ] L06.1 Created an issue from the template
