@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Usage: check-lesson.sh <head-branch> <base-ref>
-# Gate: lesson N may only pass if lessons 1..N-1 are already merged into the base.
+# Gate: lesson N may only pass if lessons 1..N-1 are already merged into <base-ref> (main).
 set -euo pipefail
 branch="${1:?head branch name required}"
 base="${2:-origin/main}"
