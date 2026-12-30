@@ -22,9 +22,9 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [x] L03.4 PR is green and ready to merge
 
 ## Lesson 04
-- [ ] L04.1 Caused a conflict
-- [ ] L04.2 Resolved it and committed the merge
-- [ ] L04.3 PR is green and ready to merge
+- [x] L04.1 Caused a conflict
+- [x] L04.2 Resolved it and committed the merge
+- [x] L04.3 PR is green and ready to merge
 
 ## Lesson 05
 - [ ] L05.1 Added upstream remote
