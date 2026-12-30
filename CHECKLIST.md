@@ -10,10 +10,10 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [x] L01.5 PR is green and ready to merge
 
 ## Lesson 02
-- [ ] L02.1 Created and listed branches
-- [ ] L02.2 Switched between branches
-- [ ] L02.3 Deleted branches
-- [ ] L02.4 PR is green and ready to merge
+- [x] L02.1 Created and listed branches
+- [x] L02.2 Switched between branches
+- [x] L02.3 Deleted branches
+- [x] L02.4 PR is green and ready to merge
 
 ## Lesson 03
 - [ ] L03.1 Did a fast-forward merge
