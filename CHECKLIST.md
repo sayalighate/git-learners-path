@@ -39,9 +39,9 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 - [ ] L06.4 PR is green and ready to merge
 
 ## Lesson 07
-- [ ] L07.1 Opened a draft PR
-- [ ] L07.2 Commented on my diff
-- [ ] L07.3 Used squash and merge
+- [ ] L07.1 Opened a draft practice PR into track/lesson-07
+- [ ] L07.2 Reviewed and commented on my own diff
+- [ ] L07.3 Squash-merged the practice PR
 - [ ] L07.4 PR is green and ready to merge
 
 ## Lesson 08

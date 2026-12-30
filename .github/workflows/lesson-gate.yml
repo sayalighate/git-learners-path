@@ -1,14 +1,17 @@
 name: lesson-gate
 on:
   pull_request:
-    branches: [main]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
 
 jobs:
   lesson-gate:
+    # Only lesson branches are gated; practice PRs (lesson 07) are skipped.
+    if: startsWith(github.head_ref, 'track/lesson-')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - name: Check lesson order and checklist
-        run: bash scripts/check-lesson.sh "${{ github.head_ref }}" "origin/${{ github.base_ref }}"
+        # Earlier lessons must be merged into main, whatever this PR's base is.
+        run: bash scripts/check-lesson.sh "${{ github.head_ref }}" origin/main
