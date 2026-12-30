@@ -4,10 +4,10 @@ Tick the boxes for a lesson **on that lesson's branch** (`track/lesson-NN`). The
 
 ## Lesson 01
 - [x] L01.1 Cloned the repo
-- [ ] L01.2 Switched to branch track/lesson-01
-- [ ] L01.3 Made a commit with git add and git commit
-- [ ] L01.4 Read git log and git diff
-- [ ] L01.5 PR is green and ready to merge
+- [x] L01.2 Switched to branch track/lesson-01
+- [x] L01.3 Made a commit with git add and git commit
+- [x] L01.4 Read git log and git diff
+- [x] L01.5 PR is green and ready to merge
 
 ## Lesson 02
 - [ ] L02.1 Created and listed branches
