@@ -1,6 +1,17 @@
 # The learning path
 
-Work through the lessons in order. Each one is a branch and a pull request. The next lesson is blocked until the previous PR is merged.
+Work through the lessons in order. Each lesson has its own branch (`track/lesson-NN`) and an open pull request (#1 to #8). The gate on lesson N stays red until lessons 1 to N-1 are merged into `main`.
+
+Every lesson follows the same loop:
+```bash
+git switch main && git pull
+git fetch origin
+git switch track/lesson-NN
+git merge main
+# ...lesson steps, commit as you go...
+git push
+```
+Then tick the boxes in the PR, comment, and merge with **Create a merge commit**.
 
 | # | Lesson | You will learn | Gate to pass |
 |---|--------|----------------|--------------|
@@ -16,9 +27,9 @@ Work through the lessons in order. Each one is a branch and a pull request. The 
 Track progress in [CHECKLIST.md](../CHECKLIST.md).
 
 ## How the gate works
-`.github/workflows/lesson-gate.yml` runs `scripts/check-lesson.sh` on every PR to `main`. It reads the lesson number from the branch name (`track/lesson-03` is lesson 03) and fails unless:
+`.github/workflows/lesson-gate.yml` runs `scripts/check-lesson.sh` on every PR from a `track/lesson-NN` branch. It reads the lesson number from the branch name (`track/lesson-03` is lesson 03) and fails unless:
 
-1. Every earlier lesson has a `submissions/NN/*.md` file already on the base branch (meaning its PR was merged).
+1. Every earlier lesson has a `submissions/NN/*.md` file already on `main`, which means its PR was merged.
 2. This PR adds `submissions/NN/<username>.md`.
 3. Every `LNN.x` box for this lesson is ticked in `CHECKLIST.md`.
 4. `scripts/checks/NN.sh`, if present, exits 0.
