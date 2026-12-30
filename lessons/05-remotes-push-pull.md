@@ -20,6 +20,7 @@ git pull
 git fetch origin
 git switch track/lesson-05
 git merge main
+git push                         # publish it, so the PR only shows your new work
 ```
 
 ### 2. Inspect remotes

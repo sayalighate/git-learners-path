@@ -18,6 +18,7 @@ git pull
 git fetch origin
 git switch track/lesson-02
 git merge main                   # bring in lesson 01 (usually "Already up to date")
+git push                         # publish it, so the PR only shows your new work
 ```
 
 ### 2. List and create branches

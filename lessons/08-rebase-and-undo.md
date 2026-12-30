@@ -25,6 +25,7 @@ git pull
 git fetch origin
 git switch track/lesson-08
 git merge main
+git push                         # publish it, so the PR only shows your new work
 mkdir -p practice/08
 ```
 

@@ -8,6 +8,7 @@ git switch main && git pull
 git fetch origin
 git switch track/lesson-NN
 git merge main
+git push
 # ...lesson steps, commit as you go...
 git push
 ```
