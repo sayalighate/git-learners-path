@@ -16,7 +16,7 @@ Work through the lessons in order. Each one is a branch and a pull request. The 
 Track progress in [CHECKLIST.md](../CHECKLIST.md).
 
 ## How the gate works
-`.github/workflows/lesson-gate.yml` runs `scripts/check-lesson.sh` on every PR to `main`. It reads the lesson number from the branch name (`lesson-03-merging` is lesson 03) and fails unless:
+`.github/workflows/lesson-gate.yml` runs `scripts/check-lesson.sh` on every PR to `main`. It reads the lesson number from the branch name (`track/lesson-03` is lesson 03) and fails unless:
 
 1. Every earlier lesson has a `submissions/NN/*.md` file already on the base branch (meaning its PR was merged).
 2. This PR adds `submissions/NN/<username>.md`.

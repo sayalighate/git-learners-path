@@ -5,11 +5,11 @@ set -euo pipefail
 branch="${1:?head branch name required}"
 base="${2:-origin/main}"
 
-if [[ ! "$branch" =~ ^lesson-([0-9]{2})- ]]; then
-  echo "::error::Branch '$branch' must be named lesson-NN-topic (for example lesson-02-branching)."
+if [[ ! "$branch" =~ ^(track/)?lesson-([0-9]{2})(-|$) ]]; then
+  echo "::error::Branch '$branch' must be named track/lesson-NN (for example track/lesson-02)."
   exit 1
 fi
-n=$((10#${BASH_REMATCH[1]}))
+n=$((10#${BASH_REMATCH[2]}))
 nn=$(printf '%02d' "$n")
 fail=0
 

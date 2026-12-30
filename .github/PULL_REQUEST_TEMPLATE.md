@@ -5,7 +5,7 @@
 <!-- Short summary in your own words -->
 
 ## Checklist
-- [ ] Branch is named `lesson-NN-topic`
+- [ ] Branch is named `track/lesson-NN`
 - [ ] I added `submissions/NN/<username>.md`
 - [ ] I ticked every box for this lesson in `CHECKLIST.md`
 - [ ] The `lesson-gate` check is green
